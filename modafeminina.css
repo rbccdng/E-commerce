@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.BarraInicial{  
+    height: 17vh;
+    background-color: #c89b90;
+    text-align: center;
+    position: relative;
+}
+.BarraInicial>img{
+    height: 17vh;
+}  
+#btnperfil{
+    fill: white;
+    position: absolute;
+    top: 50%;
+    right: 10%;
+    transform: translate(-50%,-50%);
+    height: 30px;
+}
+#BarraOpcoes{
+    background-color: #ddada1;
+    height: 7vh;
+    display: flex;
+    justify-content: space-evenly;
+}
+.redirecionamentos{
+    text-decoration: none;
+    font-family: "Lora", serif;
+    font-size: x-large;
+    color: white;
+    margin-top: 1%;
+}
+.Pag1{
+    font-family: "Lora", serif;
+    color: black;
+    font-weight: lighter;
+    height: 5vh;
+    margin-top: 2%;
+    margin-left: 4%;
+}
+.MaisProcuradas1{
+    font-family: "Lora", serif;
+    color: black;
+    font-weight: lighter;
+    font-size: larger;
+    margin-left: 4%;
+}
+.Fotos{
+    height: 24%;
+    width: 22%;
+}
+#BolsaLongchamp{
+    height: 24%;
+    width: 22%;
+    margin-bottom: 2%;
+}
+#BolsaChanel{
+    height: 24%;
+    width: 22%;
+    margin-left: 2%; 
+}
+.NomesBolsas{
+    max-width: 95%;
+    justify-content: space-evenly;
+    display: flex;
+    margin-top: 2%;
+    margin-left: -4%;
+    gap: 4%;
+}
+.precos{
+    max-width: 95%;
+    justify-content: space-evenly;
+    display: flex;
+    margin-left: -4%;
+    gap: 3.2%;
+}
+.MaisProcuradas2{
+    margin-top: 2%;
+    margin-left: 5%;
+}
+#Jacquemus{
+    height: 26%;
+    width: 24%;
+}
+.precos2{
+    max-width: 95%;
+    justify-content: space-evenly;
+    display: flex;
+    margin-left: -4%;
+    gap: 3%;
+}
+.MaisProcuradas3{
+    margin-top: 2%;
+    margin-left: 5%;
+}
