@@ -5,7 +5,7 @@
 }
 .BarraInicial{  
     height: 17vh;
-    background-color: #c89b90;
+    background-color: #E4D3C6;
     text-align: center;
     position: relative;
 }
@@ -46,12 +46,12 @@
 .linkredirecionamento{
     text-decoration: none;
     font-family: "Lora", serif;
-    color: #c89b90;
+    color: #E4D3C6;
     font-size: 25px;
 }
 
 #BarraQuemSomos{
-    background-color: #c89b90;
+    background-color: #E4D3C6;
     height: 60vh;
     text-decoration: none;
     font-family: "Lora", serif;
